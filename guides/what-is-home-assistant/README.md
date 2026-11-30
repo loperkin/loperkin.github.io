@@ -1,8 +1,8 @@
 # What Is Home Assistant? The Universal Remote for Your Smart Home
 
-A plain-English introduction from **Purpose in Practice**. Companion webpage: https://pipbuilds.com/guides/what-is-home-assistant/
+A plain-English introduction from **Purpose in Practice**. Companion webpage: https://pipbuilds.com/guides/smart-home-fundamentals/#lesson-1
 
-> **Video status:** In production. Add the final YouTube URL, embed and video metadata after publishing. Do not invent a video ID or upload date.
+> **Published video:** https://youtube.com/shorts/QlvRhYp9MJQ
 
 ## What is Home Assistant?
 
